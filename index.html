@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora Simples</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>🧮 Calculadora</h1>
+
+        <input
+            type="number"
+            id="numero1"
+            placeholder="Digite o primeiro número">
+
+        <input
+            type="number"
+            id="numero2"
+            placeholder="Digite o segundo número">
+
+        <div class="botoes">
+            <button onclick="calcular('+')">➕ Somar</button>
+            <button onclick="calcular('-')">➖ Subtrair</button>
+            <button onclick="calcular('*')">✖ Multiplicar</button>
+            <button onclick="calcular('/')">➗ Dividir</button>
+        </div>
+
+        <p id="resultado">Resultado aparecerá aqui.</p>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
